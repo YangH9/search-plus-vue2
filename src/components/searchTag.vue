@@ -108,9 +108,7 @@ export default {
       this.$emit('focus', this.index)
       const tagData = this.data
       this.tagData = tagData
-      const value = `${tagData.title}：${tagData.select
-        .map((item, index) => (index === 0 ? `${item.title}` : ` | ${item.title}`))
-        .join('')}`
+      const value = `${tagData.title}：${tagData.select.map((item, index) => (index === 0 ? `${item.title}` : ` | ${item.title}`)).join('')}`
       this.textareaOption.isFocus = true
       this.textareaOption.value = value
       this.popoverData = tagData.select.map(item => item.code)
@@ -272,5 +270,4 @@ export default {
 }
 </script>
 
-<style lang="less" scoped>
-</style>
+<style lang="less" scoped></style>
